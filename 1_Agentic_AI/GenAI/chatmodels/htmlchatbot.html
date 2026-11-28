@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LangChain Ollama Chat</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; }
+        #chat-section { display: none; }
+        #chat-box { border: 1px solid #ccc; height: 400px; overflow-y: scroll; padding: 10px; margin-bottom: 10px; }
+        .message { margin-bottom: 10px; }
+        input[type="text"], input[type="number"] { width: 75%; padding: 8px; }
+        button { padding: 8px 12px; }
+    </style>
+</head>
+<body>
+
+    <!-- Mode Selection UI -->
+    <div id="mode-section">
+        <h2>Choose Mode</h2>
+        <p>1 = angry<br>2 = sad<br>3 = funny</p>
+        <input type="number" id="choice" placeholder="tell your response : -">
+        <button onclick="setMode()">Submit</button>
+    </div>
+
+    <!-- Chat UI -->
+    <div id="chat-section">
+        <h2>----------Welcome, press 0 to exit---------</h2>
+        <div id="chat-box"></div>
+        <input type="text" id="prompt" placeholder="You : ">
+        <button onclick="sendPrompt()">Send</button>
+    </div>
+
+    <script>
+        async function setMode() {
+            const choice = document.getElementById("choice").value;
+            const res = await fetch("/set_mode", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ choice: parseInt(choice) })
+            });
+
+            if (res.ok) {
+                document.getElementById("mode-section").style.display = "none";
+                document.getElementById("chat-section").style.display = "block";
+            } else {
+                alert("Invalid choice! Use 1, 2, or 3.");
+            }
+        }
+
+        async function sendPrompt() {
+            const promptInput = document.getElementById("prompt");
+            const chatBox = document.getElementById("chat-box");
+            const prompt = promptInput.value;
+            
+            if (!prompt) return;
+
+            // Display user message
+            chatBox.innerHTML += `<div class="message"><strong>You:</strong> ${prompt}</div>`;
+            promptInput.value = "";
+
+            // Send request to API
+            const res = await fetch("/chat", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ prompt: prompt })
+            });
+            const data = await res.json();
+
+            // Display bot response
+            chatBox.innerHTML += `<div class="message"><strong>Bot:</strong> ${data.response}</div>`;
+            chatBox.scrollTop = chatBox.scrollHeight;
+
+            // Handle exit condition
+            if (prompt === "0") {
+                setTimeout(() => { location.reload(); }, 2000);
+            }
+        }
+    </script>
+</body>
+</html>

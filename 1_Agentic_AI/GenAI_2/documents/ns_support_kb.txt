@@ -1,0 +1,160 @@
+NORTHSTAR SUPPORT KNOWLEDGE BASE Version: 1.0 Last updated: 12 November
+2026
+
+1.  COMPANY OVERVIEW
+
+Northstar Home is a fictional company that sells smart home devices,
+including smart bulbs, plugs, cameras, and temperature sensors. The
+company operates an online store and provides customer support through
+email and live chat.
+
+Customer support hours are Monday to Friday, 9:00 AM to 6:00 PM IST.
+Support is closed on public holidays. Customers can contact the support
+team at support@northstar.example or through the Help section of the
+Northstar Home app.
+
+2.  PRODUCTS
+
+2.1 Aurora Smart Bulb The Aurora Smart Bulb is a Wi-Fi-enabled LED bulb.
+It supports dimming, scheduling, and voice-assistant integration. It
+requires a 2.4 GHz Wi-Fi network and works with the Northstar Home
+mobile app.
+
+Setup: - Install the bulb in a compatible light fitting. - Turn the bulb
+on and wait until it flashes twice. - Open the Northstar Home app and
+select Add Device. - Choose Lighting, then Aurora Smart Bulb. - Follow
+the in-app instructions to connect the bulb to a 2.4 GHz Wi-Fi network.
+
+If the bulb does not appear during setup, turn it off and on three times
+to reset pairing mode. Make sure the phone is connected to the same 2.4
+GHz network.
+
+2.2 Orbit Smart Plug The Orbit Smart Plug allows customers to switch
+compatible appliances on or off remotely and create schedules. It
+supports appliances rated up to 10 amps. Do not use it with appliances
+that exceed this rating, heating appliances with unusually high startup
+loads, or damaged electrical equipment.
+
+Setup: - Plug the Orbit device into a wall socket. - Press and hold its
+power button for five seconds until the indicator flashes blue. - In the
+app, select Add Device and choose Orbit Smart Plug. - Follow the
+instructions to connect it to Wi-Fi.
+
+2.3 Haven Indoor Camera The Haven Indoor Camera provides live video,
+motion notifications, and optional cloud recording. It requires a stable
+2.4 GHz Wi-Fi connection. The camera includes a physical privacy
+shutter. When the shutter is closed, the camera lens is blocked.
+
+For privacy, customers should use a strong, unique account password and
+enable two-factor authentication when available. Camera access should
+only be shared with trusted household members.
+
+3.  ORDERS AND SHIPPING
+
+Orders are usually processed within one to two business days. Standard
+shipping generally takes three to seven business days after dispatch.
+Delivery estimates are not guaranteed and may vary due to weather,
+courier delays, or local holidays.
+
+Customers receive an order confirmation email after checkout and a
+dispatch email when the parcel leaves the warehouse. The dispatch email
+contains the tracking link.
+
+If tracking has not updated for more than three business days, the
+customer should contact support with the order number. Customers should
+not send payment card details in support messages.
+
+4.  RETURNS AND REFUNDS
+
+Customers may request a return within 30 calendar days of delivery if
+the item is unused and in its original packaging. Products that are
+damaged, incomplete, or incorrect on arrival should be reported within
+48 hours of delivery, with photographs where possible.
+
+To request a return: - Open the Northstar Home app or website. - Go to
+Orders. - Select the relevant order. - Choose Request a Return and
+provide the reason.
+
+After an approved return is received and inspected, refunds are
+generally initiated within five to seven business days. The time
+required for the funds to appear depends on the customer’s bank or
+payment provider.
+
+Personalized products and items marked as final sale are not eligible
+for change-of-mind returns. This restriction does not remove any rights
+customers may have under applicable consumer protection laws.
+
+5.  TROUBLESHOOTING
+
+5.1 A device is offline Possible causes include a changed Wi-Fi
+password, a weak signal, a router restart, or a temporary internet
+outage.
+
+Recommended steps: 1. Confirm that the home internet connection is
+working. 2. Check that the device is within range of the router. 3.
+Restart the device by unplugging it for 10 seconds, if applicable. 4.
+Confirm that the router is broadcasting a 2.4 GHz network. 5. Reopen the
+app and check the device status.
+
+If the device remains offline after these steps, contact support and
+provide the product name, app version, and a description of the
+indicator light.
+
+5.2 The app cannot connect to a device Confirm that Bluetooth and local
+network permissions are enabled for the app during setup. Keep the phone
+close to the device. If setup still fails, restart the phone and device,
+then try again.
+
+5.3 Notifications are not arriving Check that notifications are enabled
+in both the Northstar Home app and the phone’s operating-system
+settings. Also check whether Do Not Disturb or battery-saving settings
+are suppressing alerts.
+
+6.  ACCOUNT SECURITY
+
+Northstar Home support will never ask customers to share their account
+password, one-time verification code, or full payment card number. If a
+customer receives a suspicious message claiming to be from Northstar
+Home, they should not click its links. They should report it through the
+official app or support email.
+
+If a customer believes their account has been compromised: - Change the
+account password immediately. - Sign out of other sessions if that
+option is available. - Enable two-factor authentication. - Contact
+support and explain what happened.
+
+7.  WARRANTY
+
+Northstar Home devices include a limited one-year warranty from the date
+of purchase, subject to the product’s warranty terms and applicable law.
+The warranty covers manufacturing defects under normal household use. It
+does not cover accidental damage, unauthorized repairs, misuse, or
+normal cosmetic wear.
+
+Customers requesting warranty assistance should provide proof of
+purchase, the product name, the serial number if available, and a
+description of the issue.
+
+8.  FREQUENTLY ASKED QUESTIONS
+
+Q: Do Aurora Smart Bulbs support 5 GHz Wi-Fi? A: No. Aurora Smart Bulbs
+require a 2.4 GHz Wi-Fi network.
+
+Q: Can I control an Orbit Smart Plug when I am away from home? A: Yes,
+provided the plug has an active internet connection and the customer can
+access their Northstar Home account.
+
+Q: How long does a standard delivery take? A: Standard shipping
+generally takes three to seven business days after dispatch.
+
+Q: When will I receive my refund? A: Northstar Home generally initiates
+an approved refund within five to seven business days after the returned
+item is received and inspected. The bank or payment provider may take
+additional time to post it.
+
+Q: What information should I provide when contacting support? A: Provide
+the order number or product name, a clear description of the issue, and
+relevant screenshots or photographs. Never include passwords, one-time
+codes, or full payment card details.
+
+END OF KNOWLEDGE BASE
